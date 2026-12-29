@@ -1,0 +1,42 @@
+FEMME SOULE  /  NIGHT RUN
+Édition Windows x64 • Mod de OS1R v0.1.1
+
+Extrais tout le dossier dans un nouvel emplacement. Ouvre FemmeSoule.exe
+depuis le dossier extrait. Garde les DLL et le dossier content à côté du jeu.
+
+Entrée        Ouvrir le menu et valider
+Flèches       Naviguer dans le menu ou se déplacer en jeu
+Q / D         Aller à gauche / à droite
+Z / S         Regarder en haut / se baisser ou rouler
+Espace        Sauter et attaquer en boule
+X             Spindash
+
+Choisis « jeu » et valide avec Entrée. Récupère les éclats de lumière
+et saute sur les petits démons pour atteindre le panneau de fin.
+
+Cette adaptation utilise le moteur SFML, les parcours, les collisions et
+les bruitages du jeu fourni. Les décors ont été recolorés. Le titre,
+les sprites du personnage, plusieurs ennemis, les objets et la musique
+ont été adaptés pour cette édition. Certains textes restent en anglais.
+La musique des niveaux est extraite du MP4 fourni, avec réduction des voix.
+Le motif de 30,48 secondes est répété 20 fois. Les thèmes du titre et
+de fin de niveau restent ceux de la version précédente, générés avec Sound.
+Apercu.png est une planche de présentation des graphismes du mod.
+Poses.png contient les neuf poses détaillées sur fond transparent (cases de 128 × 128 pixels).
+
+L'exécutable fourni a été renommé et les commandes en jeu et quelques libellés ont été modifiés.
+Aucun installateur. Le lancement sur Windows reste à vérifier.
+
+Q = gauche uniquement. Les raccourcis de changement de niveau Q/E,
+le redemarrage R et le panneau de diagnostic sont desactives.
+
+SAUVEGARDE AUTOMATIQUE
+Lance le jeu depuis le dossier extrait, dans un emplacement où tu peux écrire.
+Le jeu mémorise le dernier acte lancé, y compris au passage à l'acte suivant.
+Pour reprendre, ouvre Jeu et valide le niveau présélectionné avec Entrée.
+Les flèches gauche et droite permettent de choisir un autre acte avant de valider.
+Cette sauvegarde reprend au début de l'acte. La position exacte, le score
+et les objets collectés ne sont pas conservés.
+Garde FemmeSoule.sav et FemmeSoule.bak avec l'exécutable. Si le premier
+fichier est absent ou invalide, le jeu essaie la copie de secours.
+Pour réinitialiser, ferme le jeu et déplace les deux fichiers hors du dossier.
